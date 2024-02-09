@@ -31,6 +31,7 @@ Airpollution API response
   }
 ]
 ```
-<img width="652" alt="Screenshot 2024-02-09 at 19 31 10" src="https://github.com/cemileblks/air-pollution-checker/assets/19399376/dfb6f1be-8091-4217-8fcd-a3a5713ad48b">
+
+<img width="682" alt="Screenshot 2024-02-09 at 19 32 20" src="https://github.com/cemileblks/air-pollution-checker/assets/19399376/c1eee852-1ae8-4095-90f8-e2263272cded">
 
 
