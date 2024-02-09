@@ -2,6 +2,8 @@ Welcome to the air-pollution-checker wiki!
 
 Airpollution API response
 
+
+```
 [
   {
     "coord": [
@@ -28,3 +30,4 @@ Airpollution API response
     ]
   }
 ]
+```
