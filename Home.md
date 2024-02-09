@@ -34,4 +34,8 @@ Airpollution API response
 
 <img width="682" alt="Screenshot 2024-02-09 at 19 32 20" src="https://github.com/cemileblks/air-pollution-checker/assets/19399376/c1eee852-1ae8-4095-90f8-e2263272cded">
 
+<img width="677" alt="Screenshot 2024-02-09 at 19 33 58" src="https://github.com/cemileblks/air-pollution-checker/assets/19399376/b8b6b1f3-66fb-4318-865f-4686351d27a0">
+<img width="655" alt="Screenshot 2024-02-09 at 19 34 03" src="https://github.com/cemileblks/air-pollution-checker/assets/19399376/76aa97e3-b6f6-4196-97b8-64a611098632">
+
+
 
