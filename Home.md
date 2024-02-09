@@ -17,7 +17,7 @@ Airpollution API response
           "aqi": 1
         },
         "components": {
-          "co": 201.94053649902344,
+          "co": 201.94053649902344, // Carbon monoxide concentration 
           "no": 0.01877197064459324,
           "no2": 0.7711350917816162,
           "o3": 68.66455078125,
@@ -31,3 +31,6 @@ Airpollution API response
   }
 ]
 ```
+<img width="652" alt="Screenshot 2024-02-09 at 19 31 10" src="https://github.com/cemileblks/air-pollution-checker/assets/19399376/dfb6f1be-8091-4217-8fcd-a3a5713ad48b">
+
+
